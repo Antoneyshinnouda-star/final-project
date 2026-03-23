@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adopt | New Moon Goat Rescue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Adoption Application</h1></header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="events.html">Events</a></li>
+        </ul>
+    </nav>
+
+    <main style="max-width: 800px; margin: auto; padding: 20px;">
+        <h2>Find Your New Best Friend</h2>
+        <p>Adopted goats must go to homes with at least one other goat companion.</p>
+        
+        <form method="POST" action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="full-name" required><br><br>
+
+            <label for="age">Traveler Age:</label><br>
+            <input type="number" id="age" name="traveler-age" min="18" max="120"><br><br>
+
+            <label>Preferred Class:</label><br>
+            <input type="radio" name="ticket-class" value="economy" checked> Standard
+            <input type="radio" name="ticket-class" value="first-class"> Premium Care<br><br>
+
+            <label for="location">Preferred Location:</label><br>
+            <select id="location" name="base-selection">
+                <option value="tranquility">Seattle Area</option>
+                <option value="oceanus">Spokane Area</option>
+                <option value="tycho">Tacoma Area</option>
+            </select><br><br>
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <hr>
+        <img src="0.png" width="500" alt="Goat 4">
+        <p>All goats are vaccinated and socialized before leaving the rescue.</p>
+    </main>
+
+    <footer><p>Find your herd today!</p></footer>
+</body>
+</html>
